@@ -1,141 +1,353 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="it">
 <head>
-    <base href="/">
-
-    <meta charset="UTF-8">
-    <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-    <meta name="description" content="Portfolio web-app using Flutter.">
-
-    <link rel="stylesheet" href="style.css">
-
-    <!-- iOS meta tags & icons -->
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black">
-    <meta name="apple-mobile-web-app-title" content="Spooky Parrots">
-    <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-    <title>Spooky Parrots</title> <!-- Put site title here -->
-    <link rel="manifest" href="manifest.json">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spooky Parrots — studio indie di videogiochi</title>
+  <meta name="description" content="Spooky Parrots è un piccolo studio indie italiano: tre umani e un consiglio di amministrazione di pappagalli, sparsi per l'Italia, che fanno videogiochi (soprattutto horror).">
+  <meta name="theme-color" content="#1c1b1a">
+  <meta property="og:title" content="Spooky Parrots">
+  <meta property="og:description" content="Studio indie italiano. Tre umani, troppi pappagalli, zero uffici.">
+  <meta property="og:image" content="https://www.spookyparrots.com/img/logo.png">
+  <meta property="og:url" content="https://www.spookyparrots.com/">
+  <link rel="icon" href="img/logo-256.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- Loading animation from CodePen -->
-<!-- https://codepen.io/jkantner/pen/ExVWpmx -->
-<div class="preloader">
-    <div class="box">
-        <div class="box__inner">
-            <div class="box__back-flap"></div>
-            <div class="box__right-flap"></div>
-            <div class="box__front-flap"></div>
-            <div class="box__left-flap"></div>
-            <div class="box__front"></div>
+<a class="skip" href="#giochi">Salta ai giochi</a>
+
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="Spooky Parrots, torna su">
+    <img src="img/logo-256.png" alt="" width="40" height="40">
+    <span>Spooky Parrots</span>
+  </a>
+  <nav aria-label="Sezioni">
+    <a href="#giochi">Giochi</a>
+    <a href="#chi-siamo">Chi siamo</a>
+    <a href="#storia">Storia</a>
+    <a href="#supportaci">Supportaci</a>
+    <a href="#contatti">Contatti</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Studio indie · Italia (più o meno tutta)</p>
+      <h1>Facciamo videogiochi che fanno un po' paura.<br><span class="accent">I pappagalli fanno il resto.</span></h1>
+      <p class="lead">
+        Siamo Spooky Parrots: tre umani e un consiglio di amministrazione piumato che sviluppano giochi indie, soprattutto horror.
+        Un tempo stavamo a Roma. Adesso siamo sparpagliati per lo Stivale e ci vediamo in videochiamata, come i professionisti seri che fingiamo di essere.
+      </p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#giochi">Guarda i giochi</a>
+        <a class="btn btn-ghost" href="https://spookyparrots.itch.io/" rel="noopener">Siamo su itch.io ↗</a>
+      </div>
+    </div>
+    <button class="hero-logo" type="button" aria-label="Accarezza il pappagallo">
+      <img src="img/logo.png" alt="Logo di Spooky Parrots: un pappagallo verde e uno arancione" width="595" height="600">
+      <span class="squawk" aria-live="polite"></span>
+    </button>
+  </section>
+
+  <!-- STATS STRIP -->
+  <section class="strip" aria-label="Lo studio in numeri">
+    <div><strong>3</strong><span>umani</span></div>
+    <div><strong>2</strong><span>giochi pubblicati</span></div>
+    <div><strong>5</strong><span>settimane per fare Downlight</span></div>
+    <div><strong>0</strong><span>uffici</span></div>
+    <div><strong>∞</strong><span>semi di girasole</span></div>
+  </section>
+
+  <!-- GIOCHI -->
+  <section id="giochi" class="section">
+    <div class="section-head">
+      <h2>I nostri giochi</h2>
+      <p>Gratis (o quanto ti senti generoso) su itch.io, per Windows e macOS.</p>
+    </div>
+
+    <!-- One Last Night -->
+    <article class="game">
+      <div class="game-media">
+        <a class="shot-main" href="https://spookyparrots.itch.io/one-last-night" rel="noopener">
+          <img src="img/oln/oln-1.jpg" alt="One Last Night: un casello autostradale sotto la pioggia, visto dal parabrezza del taxi" width="1280" height="720">
+        </a>
+        <div class="shots">
+          <img src="img/oln/oln-2.jpg" alt="Cartelloni pubblicitari in una strada buia e bagnata" width="1280" height="720" loading="lazy">
+          <img src="img/oln/oln-3.jpg" alt="Un camion dei pompieri abbandonato in una piazza deserta" width="1280" height="720" loading="lazy">
+          <img src="img/oln/oln-4.jpg" alt="Un monumento illuminato dietro un'auto ferma" width="1280" height="720" loading="lazy">
         </div>
-    </div>
-    <div class="box">
-        <div class="box__inner">
-            <div class="box__back-flap"></div>
-            <div class="box__right-flap"></div>
-            <div class="box__front-flap"></div>
-            <div class="box__left-flap"></div>
-            <div class="box__front"></div>
+      </div>
+      <div class="game-body">
+        <div class="tags">
+          <span>Horror psicologico</span><span>Low-poly</span><span>Finali multipli</span><span>~1 ora</span>
         </div>
+        <h3>One Last Night</h3>
+        <pre class="terminal" aria-label="Messaggio di benvenuto di CAR-ON.TE"><span class="t-head">CAR-ON.TE v1.0.4 — connesso</span>
+BENVENUTO, TRAGHETTATORE.
+IL TUO COMPITO È RIPORTARE LE PERSONE
+A DESTINAZIONE. LORO CREDONO IN TE.
+IO CREDO IN TE.<span class="caret" aria-hidden="true">_</span></pre>
+        <p>Guidi un taxi in una città piovosa, di notte. Portare un cliente dove ti chiede è facile… ma si può fare molto di più, no? Ascolta i passeggeri, esplora, e scopri cosa nasconde davvero questa notte.</p>
+        <p class="meta">Windows · macOS · Gratis · Fatto con Unity</p>
+        <a class="btn btn-primary" href="https://spookyparrots.itch.io/one-last-night" rel="noopener">Scarica su itch.io ↗</a>
+      </div>
+    </article>
+
+    <!-- Downlight -->
+    <article class="game game-flip">
+      <div class="game-media">
+        <a class="shot-main" href="https://spookyparrots.itch.io/downlight-demo" rel="noopener">
+          <img src="img/dl/dl-1.jpg" alt="Downlight: il protagonista punta una torcia di oscurità viola lungo i binari di una miniera" width="1280" height="720">
+          <span class="badge">Demo</span>
+        </a>
+        <div class="shots">
+          <img src="img/dl/dl-cover.png" alt="Copertina di Downlight: il titolo in pixel art su sfondo viola" width="800" height="800" loading="lazy">
+          <img src="img/dl/dl-2.jpg" alt="Creature nell'oscurità attorno al protagonista, illuminate da luci verdi" width="1280" height="720" loading="lazy">
+          <img src="img/dl/dl-3.jpg" alt="Il protagonista illumina dei binari in una galleria buia" width="1280" height="720" loading="lazy">
+        </div>
+      </div>
+      <div class="game-body">
+        <div class="tags">
+          <span>Survival horror</span><span>Puzzle</span><span>Pixel art</span><span>Greenlight Jam 2022</span>
+        </div>
+        <h3>Downlight <small>— Demo</small></h3>
+        <p class="quote">Un paesino di pescatori, una miniera, un bioma alieno che filtra da una reliquia sottoterra. E tu, senza armi.</p>
+        <p>Hai una torcia che spara luce <em>e</em> oscurità. Ogni creatura reagisce in modo diverso: puoi nasconderti, attirarle, metterle una contro l'altra. Fatto in 5 settimane per la Greenlight Jam 2022, dopo che il nostro artista ci ha ghostato il primo giorno. Quindi sì, la pixel art l'abbiamo imparata lì.</p>
+        <p class="meta">Windows · macOS · Paga quanto vuoi · ★ 5.0 su itch.io</p>
+        <a class="btn btn-primary" href="https://spookyparrots.itch.io/downlight-demo" rel="noopener">Scarica su itch.io ↗</a>
+      </div>
+    </article>
+
+    <!-- Bestiario -->
+    <div class="bestiary">
+      <div class="bestiary-head">
+        <h3>La catena alimentare di Downlight</h3>
+        <p>Nel gioco i mostri si mangiano a vicenda, in un ordine preciso. Indovina chi sta in fondo.</p>
+      </div>
+      <ol class="chain">
+        <li>
+          <span class="sprite" style="--src:url(img/sprites/coral.png);--f:96px;--n:3;--s:1" role="img" aria-label="Living Coral"></span>
+          <strong>Living Coral</strong><span>Un albero con le zampe. Sta in cima. Nessuno discute.</span>
+        </li>
+        <li class="unknown">
+          <span class="sprite-missing" aria-hidden="true">?</span>
+          <strong>Wurm</strong><span>Non l'abbiamo mai disegnato. Meglio così.</span>
+        </li>
+        <li>
+          <span class="sprite" style="--src:url(img/sprites/anemone.png);--f:32px;--n:3;--s:3" role="img" aria-label="Anemone"></span>
+          <strong>Anemone</strong><span>Sembra un fiore. Non è un fiore.</span>
+        </li>
+        <li>
+          <span class="sprite" style="--src:url(img/sprites/bigmouth.png);--f:96px;--n:5;--s:1" role="img" aria-label="BigMouth"></span>
+          <strong>BigMouth</strong><span>Il nome dice già tutto.</span>
+        </li>
+        <li>
+          <span class="sprite" style="--src:url(img/sprites/mutated.png);--f:64px;--n:4;--s:1.5" role="img" aria-label="Mutated Human"></span>
+          <strong>Mutated Human</strong><span>Era un pescatore. Ora ha altri hobby.</span>
+        </li>
+        <li>
+          <span class="sprite" style="--src:url(img/sprites/froggy.png);--f:64px;--n:2;--s:1.5" role="img" aria-label="Froggy"></span>
+          <strong>Froggy</strong><span>Una rana. Più o meno.</span>
+        </li>
+        <li class="you">
+          <span class="sprite" style="--src:url(img/sprites/hero.png);--f:64px;--n:2;--s:1.5" role="img" aria-label="Il protagonista"></span>
+          <strong>Tu</strong><span>Laurea in biologia marina, una torcia strana, nessuna munizione. Buona fortuna.</span>
+        </li>
+      </ol>
     </div>
-    <div class="line">
-        <div class="line__inner"></div>
+
+    <p class="next">
+      <span class="dot" aria-hidden="true"></span>
+      Altro in arrivo. Non possiamo dire cosa. Un po' perché è segreto, un po' perché i pappagalli hanno mangiato gli appunti.
+    </p>
+  </section>
+
+  <!-- CHI SIAMO -->
+  <section id="chi-siamo" class="section">
+    <div class="section-head">
+      <h2>Chi siamo</h2>
+      <p>Un team distribuito, nel senso che ognuno sta a casa sua. Lauree completamente inutili per fare videogiochi: check.</p>
     </div>
-    <div class="line">
-        <div class="line__inner"></div>
+
+    <div class="crew">
+      <article class="member">
+        <img src="img/guido.jpg" alt="Guido con un pappagallo sulla spalla" width="551" height="433" loading="lazy">
+        <div class="member-body">
+          <h3>Guido</h3>
+          <p class="role">Programmatore</p>
+          <p>Anni di studi di lingue e civiltà orientali, poi sviluppatore di app, quindi ovviamente è diventato il nostro programmatore. Lo trovi in streaming a imprecare contro Unity e la matematica.</p>
+        </div>
+      </article>
+
+      <article class="member">
+        <img src="img/valerio.jpg" alt="Valerio con un pappagallo sulla spalla" width="551" height="433" loading="lazy">
+        <div class="member-body">
+          <h3>Valerio</h3>
+          <p class="role">Game designer</p>
+          <p>Cresciuto con un Mega Drive in camera e Advanced D&amp;D sulla scrivania. Poi filosofia, semiotica, psicologia e un periodo da capo cantiere. Ora racconta storie e progetta mondi. Sostiene che pensare sia lavorare, e nessuno è mai riuscito a smentirlo.</p>
+        </div>
+      </article>
+
+      <article class="member">
+        <img src="img/adelina.jpg" alt="Foto di Adelina" width="551" height="433" loading="lazy">
+        <div class="member-body">
+          <h3>Adelina</h3>
+          <p class="role">Grafica</p>
+          <p>Dopo scienze politiche è diventata la nostra grafica bacchettona. Se un pixel è storto, lei lo sa. E te lo dice.</p>
+        </div>
+      </article>
+
+      <article class="member member-wide">
+        <img src="img/leo-mia.jpg" alt="Leo e Mia, i due pappagalli dello studio, stretti uno all'altra su una mano" width="900" height="900" loading="lazy">
+        <div class="member-body">
+          <h3>Leo e Mia</h3>
+          <p class="role">Consiglio di amministrazione</p>
+          <p>Anni passati a lisciarsi le penne li hanno resi i nostri azionisti di maggioranza e tiranni illuminati. Retribuiti in frutta. Approvano ogni decisione urlando, e ogni riunione finisce quando dicono loro.</p>
+          <p class="memory">🪶 In ricordo di George e Marty, soci fondatori.</p>
+        </div>
+      </article>
     </div>
-    <div class="line">
-        <div class="line__inner"></div>
+
+    <div class="loves">
+      <h3>Cose che ci hanno rovinato (in senso buono)</h3>
+      <ul>
+        <li>Silent Hill</li>
+        <li>Penumbra</li>
+        <li>Amnesia</li>
+        <li>Il Mega Drive</li>
+        <li>Dungeons &amp; Dragons</li>
+        <li>I film horror visti troppo presto</li>
+      </ul>
     </div>
-    <div class="line">
-        <div class="line__inner"></div>
+  </section>
+
+  <!-- STORIA -->
+  <section id="storia" class="section">
+    <div class="section-head">
+      <h2>Come siamo arrivati qui</h2>
+      <p>Breve storia di uno studio senza studio.</p>
     </div>
-    <div class="line">
-        <div class="line__inner"></div>
+
+    <div class="story">
+      <ol class="timeline">
+        <li>
+          <span class="when">Roma</span>
+          <h3>Nasce Spooky Parrots</h3>
+          <p>Due amici, una grafica, una pila di documenti chiamati «Idee» e dei pappagalli che urlano in sottofondo. L'obiettivo: fare videogiochi per vivere. Soprattutto horror.</p>
+        </li>
+        <li>
+          <span class="when">2022</span>
+          <h3>One Last Night</h3>
+          <p>Il nostro primo gioco: un taxi, una città sotto la pioggia, un'app inquietante. Low-poly, Unity, tante notti insonni. Coerente.</p>
+        </li>
+        <li>
+          <span class="when">Giugno 2022</span>
+          <h3>Downlight, in 5 settimane</h3>
+          <p>Greenlight Jam 2022: passiamo dal 3D al 2D, il nostro artista sparisce, impariamo la pixel art di corsa. Esce la demo. Poi dormiamo per un mese.</p>
+        </li>
+        <li>
+          <span class="when">Estate 2022</span>
+          <h3>Il summit in montagna</h3>
+          <p>Una settimana in Friuli, internet a singhiozzo e vino a un euro al bicchiere. Decisioni prese: tornare al 3D, che è casa nostra, e iniziare a fare streaming su Twitch (partendo da Penumbra, ovviamente).</p>
+        </li>
+        <li class="now">
+          <span class="when">Oggi</span>
+          <h3>Sparsi per l'Italia</h3>
+          <p>Non più a Roma, ma ognuno nella sua città, con il suo pappagallo e la sua connessione. Lo studio è dove c'è il Wi-Fi.</p>
+        </li>
+      </ol>
+      <figure class="polaroid">
+        <img src="img/guido-valerio.jpg" alt="Guido e Valerio sorridenti in un paesino di montagna" width="820" height="616" loading="lazy">
+        <figcaption>Riunione strategica, estate 2022. Sobri al 60%.</figcaption>
+      </figure>
     </div>
-    <div class="line">
-        <div class="line__inner"></div>
+  </section>
+
+  <!-- SUPPORTACI -->
+  <section id="supportaci" class="section">
+    <div class="section-head">
+      <h2>Supportaci</h2>
+      <p>Fare videogiochi costa. E i nostri pappagalli mangiano come piccoli dinosauri verdi (perché è quello che sono).</p>
     </div>
-    <div class="line">
-        <div class="line__inner"></div>
+    <div class="support">
+      <a class="support-card" href="https://ko-fi.com/spookyparrots706" rel="noopener">
+        <span class="support-emoji" aria-hidden="true">☕</span>
+        <strong>Ko-fi</strong>
+        <span>Una donazione singola, un caffè per noi o una fragola per loro.</span>
+        <span class="go">Offrici un caffè ↗</span>
+      </a>
+      <a class="support-card" href="https://patreon.com/SpookyParrots" rel="noopener">
+        <span class="support-emoji" aria-hidden="true">🦜</span>
+        <strong>Patreon</strong>
+        <span>Un abbonamento per aiutarci a fare nuovi giochi, con qualche ricompensa in cambio.</span>
+        <span class="go">Diventa patron ↗</span>
+      </a>
     </div>
-</div>
+  </section>
+
+  <!-- CONTATTI -->
+  <section id="contatti" class="section contact">
+    <div class="section-head">
+      <h2>Contatti</h2>
+      <p>Scrivici per collaborazioni, stampa, bug report o foto del tuo pappagallo (queste hanno la priorità).</p>
+    </div>
+    <a class="mail" href="mailto:info@spookyparrots.com">info@spookyparrots.com</a>
+    <ul class="socials">
+      <li><a href="https://spookyparrots.itch.io/" rel="noopener">itch.io</a></li>
+      <li><a href="https://www.instagram.com/spookyparrots/" rel="noopener">Instagram</a></li>
+      <li><a href="https://twitter.com/ParrotsSpooky" rel="noopener">X / Twitter</a></li>
+      <li><a href="https://www.twitch.tv/spookyparrots" rel="noopener">Twitch</a></li>
+    </ul>
+    <p class="where">📍 Sede: un po' ovunque in Italia. Ex sede: Roma. Sede spirituale: il trespolo.</p>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year">2026</span> Spooky Parrots · Nessun cookie, nessun tracker. Solo pappagalli.</p>
+</footer>
 
 <script>
-    var serviceWorkerVersion = "1044052180";
-    var isSafari = navigator.vendor && navigator.vendor.indexOf('Apple') > -1 &&
-               navigator.userAgent &&
-               navigator.userAgent.indexOf('CriOS') == -1 &&
-               navigator.userAgent.indexOf('FxiOS') == -1;
-    var scriptLoaded = false;
-    function loadMainDartJs() {
-      if (scriptLoaded) {
-        return;
-      }
-      if (isSafari) {
-        document.body.innerHTML = '';
-      }
-      scriptLoaded = true;
-      var scriptTag = document.createElement('script');
-      scriptTag.src = 'main.dart.js';
-      scriptTag.type = 'application/javascript';
-      document.body.append(scriptTag);
-    }
+  document.getElementById('year').textContent = new Date().getFullYear();
 
-    if ('serviceWorker' in navigator) {
-      // Service workers are supported. Use them.
-      window.addEventListener('load', function () {
-        // Wait for registration to finish before dropping the <script> tag.
-        // Otherwise, the browser will load the script multiple times,
-        // potentially different versions.
-        var serviceWorkerUrl = 'flutter_service_worker.js?v=' + serviceWorkerVersion;
-        navigator.serviceWorker.register(serviceWorkerUrl)
-          .then((reg) => {
-            function waitForActivation(serviceWorker) {
-              serviceWorker.addEventListener('statechange', () => {
-                if (serviceWorker.state == 'activated') {
-                  console.log('Installed new service worker.');
-                  loadMainDartJs();
-                }
-              });
-            }
-            if (!reg.active && (reg.installing || reg.waiting)) {
-              // No active web worker and we have installed or are installing
-              // one for the first time. Simply wait for it to activate.
-              waitForActivation(reg.installing ?? reg.waiting);
-            } else if (!reg.active.scriptURL.endsWith(serviceWorkerVersion)) {
-              // When the app updates the serviceWorkerVersion changes, so we
-              // need to ask the service worker to update.
-              console.log('New service worker available.');
-              reg.update();
-              waitForActivation(reg.installing);
-            } else {
-              // Existing service worker is still good.
-              console.log('Loading app from service worker.');
-              loadMainDartJs();
-            }
-          });
+  // Accarezza il pappagallo
+  (function () {
+    var btn = document.querySelector('.hero-logo');
+    var out = btn.querySelector('.squawk');
+    var lines = ['SQUAWK!', 'Cracker?', 'Più fragole!', 'Bug? Quale bug?', 'Assumete altri pappagalli', 'Ship it!', 'Non toccare le penne', 'SQUAAAWK!!'];
+    var i = 0, t;
+    btn.addEventListener('click', function () {
+      out.textContent = lines[i++ % lines.length];
+      btn.classList.remove('wiggle');
+      void btn.offsetWidth;
+      btn.classList.add('wiggle', 'talking');
+      clearTimeout(t);
+      t = setTimeout(function () { btn.classList.remove('talking'); }, 1400);
+    });
+  })();
 
-        // If service worker doesn't succeed in a reasonable amount of time,
-        // fallback to plaint <script> tag.
-        setTimeout(() => {
-          if (!scriptLoaded) {
-            console.warn(
-              'Failed to load app from service worker. Falling back to plain <script> tag.',
-            );
-            loadMainDartJs();
-          }
-        }, 4000);
+  // Galleria: click su una miniatura la scambia con l'immagine principale
+  document.querySelectorAll('.game-media').forEach(function (media) {
+    var main = media.querySelector('.shot-main img');
+    media.querySelectorAll('.shots img').forEach(function (thumb) {
+      thumb.tabIndex = 0;
+      thumb.setAttribute('role', 'button');
+      function swap() {
+        var src = main.src, alt = main.alt;
+        main.src = thumb.src; main.alt = thumb.alt;
+        thumb.src = src; thumb.alt = alt;
+      }
+      thumb.addEventListener('click', swap);
+      thumb.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); swap(); }
       });
-    } else {
-      // Service workers not supported. Just drop the <script> tag.
-      loadMainDartJs();
-    }
-
-
+    });
+  });
 </script>
 </body>
 </html>
